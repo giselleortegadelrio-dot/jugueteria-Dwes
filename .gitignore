@@ -1,0 +1,7 @@
+.idea/
+/vendor/
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+!/public/uploads/ejemplo_*
+!/public/uploads/thumb_ejemplo_*

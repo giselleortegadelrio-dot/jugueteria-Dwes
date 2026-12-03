@@ -1,0 +1,14 @@
+{
+    "name": "dwes/jugueteria.local",
+    "description": "Proyecto de DWES: jugueteria",
+    "type": "project",
+    "require": {
+        "monolog/monolog": "^3.13",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jugueteria\\": "src/"
+        }
+    }
+}
