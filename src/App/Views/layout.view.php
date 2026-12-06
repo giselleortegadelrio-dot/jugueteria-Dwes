@@ -14,6 +14,7 @@
             <li><a href="/">Inicio</a></li>
             <li><a href="/juguetes">Juguetes</a></li>
             <?php if ($usuario !== null): ?>
+                <li><a href="/tiendas">Tiendas</a></li>
                 <li><a href="/logout">Salir (<?= htmlspecialchars($usuario->getUsername(), ENT_QUOTES,
                                 'UTF-8') ?>)</a></li>
             <?php else: ?>
