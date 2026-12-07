@@ -9,6 +9,8 @@ agrupados por categorías.
 - Registro con CAPTCHA, login y logout.
 - Roles `ROLE_ADMIN`, `ROLE_USER` y anónimo, controlados en el router (redirección al login, página 403 y página 404).
 - Juguetes: listar, ver, crear, buscar y eliminar (eliminar, solo administrador).
+- Tiendas: listar, buscar por nombre, ver, crear (con imagen) y eliminar (solo administrador).
+  El botón «Editar» está pero no funciona: no se ha implementado.
 - Subida de imagen JPG o PNG (máximo 2 MB), con miniatura e imagen por defecto.
 - Registro de las altas en `logs/logs.log` con Monolog.
 - `cookies.php`: prueba de sesiones con un contador de visitas (`http://jugueteria.local/cookies.php`).

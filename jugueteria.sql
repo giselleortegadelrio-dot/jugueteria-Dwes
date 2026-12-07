@@ -29,6 +29,13 @@ CREATE TABLE juguete (
     FOREIGN KEY (categoria) REFERENCES categoria (id)
 ) ENGINE = InnoDB;
 
+CREATE TABLE tienda (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    direccion VARCHAR(200) NOT NULL,
+    imagen VARCHAR(100) NULL
+) ENGINE = InnoDB;
+
 -- Usuarios de prueba: admin / admin  y  lucia / usuario123
 INSERT INTO usuario (username, password, role) VALUES
     ('admin', '$2y$10$Tz2ObMNZ.r.B7tka8WBMXOGauq9StwJWKkPumS6BW9qInbYZv.3Ee', 'ROLE_ADMIN'),
@@ -44,6 +51,10 @@ INSERT INTO juguete (nombre, descripcion, precio, categoria, imagen) VALUES
     ('Oso de peluche', 'Oso de peluche suave de 30 cm', 14.95, 1, 'ejemplo_oso.jpg'),
     ('Bloques de madera', 'Bloques de madera de colores, 50 piezas', 19.50, 2, 'ejemplo_bloques.jpg'),
     ('Parchís', 'Parchís y oca en un tablero reversible', 9.99, 3, 'ejemplo_parchis.jpg');
+
+INSERT INTO tienda (nombre, direccion) VALUES
+    ('Juguetería Centro', 'Calle Mayor 12, Madrid'),
+    ('Juguetería Norte', 'Avenida del Norte 5, Bilbao');
 
 -- Usuario de la aplicación con los permisos mínimos (ni DROP ni ALTER)
 CREATE USER IF NOT EXISTS 'dwes'@'localhost' IDENTIFIED BY 'dwes';
