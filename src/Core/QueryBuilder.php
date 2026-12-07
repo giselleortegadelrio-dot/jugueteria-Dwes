@@ -97,7 +97,7 @@ class QueryBuilder
         $strArray = implode(
             ", ",
             array_map(
-                fn($key, $value) => "$key = :$key",
+                fn($key) => "$key = :$key",
                 array_filter(
                     array_keys($arrEntity), fn($key) => $key !== 'id'
                 )
